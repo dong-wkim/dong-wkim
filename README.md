@@ -14,6 +14,9 @@
   </a>
 </div>
 
+> [!NOTE]
+> Template repositories have been created for systematic reviews, data collection, meta-analyses, and manuscripts.
+
 **Table of Contents**
 
 1. **Projects**
